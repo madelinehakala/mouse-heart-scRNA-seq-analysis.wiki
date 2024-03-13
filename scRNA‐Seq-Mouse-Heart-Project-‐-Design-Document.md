@@ -13,8 +13,10 @@ Historically, researchers have assumed that many tissues in the heart exhibit re
 ![images](https://github.com/madelinehakala/mouse-heart-scRNA-seq-analysis/assets/117949834/2ae6cf97-4b35-4da0-ba93-aa76b2999e7d)
 
 ## Goals & Non-Goals
+* INSERT HERE
 
 ## Proposed Solutions
+* INSERT HERE
 
 ## Milestones
 
