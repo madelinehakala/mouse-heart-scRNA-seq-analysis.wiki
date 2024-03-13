@@ -10,6 +10,8 @@ The general workflow is as follows:
 ## Context
 Historically, researchers have assumed that many tissues in the heart exhibit relative tissue and cell homogeneity. With the rise of scRNA-Seq technology, we are now able to compare the expression levels of genes in different cell types, which has begun to challenge this assumption of homogeneity. Through selecting for muscle cells in a scRNA-Seq dataset, we are able to assess the true level of homogeneity present in the muscle tissue of the mouse heart.
 
+![images](https://github.com/madelinehakala/mouse-heart-scRNA-seq-analysis/assets/117949834/2ae6cf97-4b35-4da0-ba93-aa76b2999e7d)
+
 ## Goals & Non-Goals
 
 ## Proposed Solutions
