@@ -1,5 +1,7 @@
 ## Overview
-The overall goal of our project is to build a pipeline to analyze scRNA-Seq data from the mouse heart. We are aiming to quantify and compare the expression levels of genes that are known to be implicated in muscle contraction.
+This project is a collaboration between bioinformatics students in COMP 383/483 and the Barefield Lab of Loyola's Health Sciences Campus (https://www.barefieldlab.org).
+
+The overall goal of our project is to build a pipeline to analyze scRNA-Seq data from the mouse heart. We are aiming to quantify and compare the expression levels of genes that are known to be implicated in muscle contraction in individual muscle cells in the heart. Traditional RNA-Seq analysis approaches utilize average expression levels of genes, but this can lead to inappropriate assumptions that all cells within a cluster express genes in a homogeneous manner. By outputting the relative expression levels of muscle contraction genes in individual muscle cells, we can begin the understand the differences in gene expression levels between different muscle cells in the heart. Additionally, we can assess which genes tend to be expressed together--and which are not. This will provide valuable insight into the f
 
 The general workflow is as follows:
 1. Retrieve data from GEO.
