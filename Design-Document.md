@@ -33,7 +33,9 @@ At its core, this is a very data-driven project. Therefore, our final pipeline w
 * Optimizing the pipeline's efficiency
 * Adding significant functionality for the analysis of relative expression levels, once obtained
 
-## Proposed Solutions
+## Proposed Solution
+Our proposed solution involves building a pipeline to quantify the expression levels of genes in individual cells, specifically select for the muscle cells using muscle marker genes, and finally determine the relative expression levels of muscle contraction genes of interest within the muscle cells. This will involve significant preprocessing to quantify and filter data.
+
 <img width="969" alt="Screen Shot 2024-03-15 at 9 42 04 PM" src="https://github.com/madelinehakala/mouse-heart-scRNA-seq-analysis/assets/117949834/772b94e4-8d82-4919-beb4-6cb01e2b47a9">
 
 **A variety of packages and tools will be used to build this pipeline. An ongoing list can be found below:**
@@ -42,6 +44,7 @@ At its core, this is a very data-driven project. Therefore, our final pipeline w
 * Cell Ranger: the analysis pipeline we will use to perform data preprocessing steps (https://www.10xgenomics.com/support/software/cell-ranger/latest)
 * Seurat: the package we will use to analyze/cluster our data once it has been preprocessed in Cell Ranger
 * Matplotlib/Seaborn: packages we will use for final visualization of our data
+
 
 
 **Muscle Contraction Genes of Interest:**
