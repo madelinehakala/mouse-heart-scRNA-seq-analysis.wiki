@@ -36,14 +36,15 @@ At its core, this is a very data-driven project. Therefore, our final pipeline w
 ## Proposed Solutions
 <img width="969" alt="Screen Shot 2024-03-15 at 9 42 04 PM" src="https://github.com/madelinehakala/mouse-heart-scRNA-seq-analysis/assets/117949834/772b94e4-8d82-4919-beb4-6cb01e2b47a9">
 
-A variety of packages and tools will be used to build this pipeline. An ongoing list can be found below:
+**A variety of packages and tools will be used to build this pipeline. An ongoing list can be found below:**
 
 * Gene Expression Omnibus (GEO): the database where our data is stored (https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE132658)
 * Cell Ranger: the analysis pipeline we will use to perform data preprocessing steps (https://www.10xgenomics.com/support/software/cell-ranger/latest)
 * Seurat: the package we will use to analyze/cluster our data once it has been preprocessed in Cell Ranger
 * Matplotlib/Seaborn: packages we will use for final visualization of our data
 
-Muscle Contraction Genes of Interest:
+
+**Muscle Contraction Genes of Interest:**
 
 <img width="404" alt="Screen Shot 2024-03-15 at 9 53 54 PM" src="https://github.com/madelinehakala/mouse-heart-scRNA-seq-analysis/assets/117949834/f655cbdf-ca42-42e9-aa65-734e9fe022de">
 
