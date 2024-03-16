@@ -20,10 +20,9 @@ Physicians have long understood that proper muscle contraction is critical to th
 <img width="766" alt="Screen Shot 2024-03-15 at 7 10 02 PM" src="https://github.com/madelinehakala/mouse-heart-scRNA-seq-analysis/assets/117949834/ffd0178a-6e30-4b97-a0e9-445dabcc00f2">
 
 
-
 ## Goals & Non-Goals
 **Goals:**
-* Update the previously-created pipeline to select for cells from Zones II and III
+* Update the previously-created pipeline to cluster cells from Zones II and III
 * Select for muscle cells within Zones II and III by utilizing muscle cell marker genes
 * Determine average expression levels of 20-30 muscle contraction genes
 * Calculate relative expression levels of 20-30 muscle contraction genes for each individual muscle cell
