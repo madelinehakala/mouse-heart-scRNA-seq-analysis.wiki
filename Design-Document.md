@@ -49,7 +49,8 @@ Our proposed solution involves building a pipeline to quantify the expression le
 
 **Muscle Contraction Genes of Interest:**
 
-<img width="404" alt="Screen Shot 2024-03-15 at 9 53 54 PM" src="https://github.com/madelinehakala/mouse-heart-scRNA-seq-analysis/assets/117949834/f655cbdf-ca42-42e9-aa65-734e9fe022de">
+<img width="681" alt="Screen Shot 2024-03-15 at 9 59 38 PM" src="https://github.com/madelinehakala/mouse-heart-scRNA-seq-analysis/assets/117949834/1df51397-3bd7-4715-afc9-9bc759b607fa">
+
 
 
 ## Milestones
