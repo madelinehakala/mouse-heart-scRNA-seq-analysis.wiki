@@ -20,6 +20,8 @@ Physicians have long understood that proper muscle contraction is critical to th
 
 
 ## Goals & Non-Goals
+At its core, this is a very data-driven project. Therefore, our final pipeline will be built specifically for the scRNA-Seq mouse heart dataset that we are using. While, time-permitting, we may update the pipeline to be more readily generalizable for other projects, our main goal is data analysis, not package-building. Specific goals and non-goals are listed below.
+
 **Goals:**
 * Filtering the data to include only muscle cells from Zones II and III
 * Determining both average and relative expression levels of 20-30 muscle contraction genes
