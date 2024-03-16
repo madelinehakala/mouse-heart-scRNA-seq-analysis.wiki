@@ -15,9 +15,7 @@ The overall goal of our project is to build a pipeline to analyze scRNA-Seq data
 ![images](https://github.com/madelinehakala/mouse-heart-scRNA-seq-analysis/assets/117949834/2ae6cf97-4b35-4da0-ba93-aa76b2999e7d)
 
 ## Context
-Proper muscle contraction is critical to the overall function of the heart.
-
-Historically, researchers have assumed that many tissues in the heart exhibit relative tissue and cell homogeneity. With the rise of scRNA-Seq technology, we are now able to compare the expression levels of genes in different cell types, which has begun to challenge this assumption of homogeneity. Through selecting for muscle cells in a scRNA-Seq dataset, we are able to assess the true level of homogeneity present in the muscle tissue of the mouse heart.
+Physicians have long understood that proper muscle contraction is critical to the overall function of the heart. The genetic basic behind muscle contraction in the heart, however, is still an active area of research. Historically, researchers had assumed that most cell clusters, including the muscle cells involved in heart contraction, were relatively homogenous in regard to gene expression. Health conditions, therefore, were assumed to be the result of genetic mutations or gene expression issues that were consistent across all the cells in a cluster, such as the muscle cells in the heart. With the rise of scRNA-Seq technology, we are now able to compare the expression levels of genes in individual cells, which has begun to challenge this assumption of homogeneity. Through selecting for muscle cells in a scRNA-Seq dataset, we will be able to assess the true level of homogeneity present in the muscle tissue of the mouse heart. In doing so, we can determine which (potentially different) combinations of genes must be expressed together to allow the heart to contract normally.
 
 <img width="766" alt="Screen Shot 2024-03-15 at 7 10 02 PM" src="https://github.com/madelinehakala/mouse-heart-scRNA-seq-analysis/assets/117949834/ffd0178a-6e30-4b97-a0e9-445dabcc00f2">
 
