@@ -43,6 +43,9 @@ A variety of packages and tools will be used to build this pipeline. An ongoing 
 * Seurat: the package we will use to analyze/cluster our data once it has been preprocessed in Cell Ranger
 * Matplotlib/Seaborn: packages we will use for final visualization of our data
 
+Muscle Contraction Genes of Interest:
+<img width="404" alt="Screen Shot 2024-03-15 at 9 53 54 PM" src="https://github.com/madelinehakala/mouse-heart-scRNA-seq-analysis/assets/117949834/f655cbdf-ca42-42e9-aa65-734e9fe022de">
+
 
 ## Milestones
 A tentative timeline for the completion of this project is below. Our current plan is to work primarily as a group rather than dividing up the project responsibilities. More specific details will be added on individual responsibilities as they are determined. 
