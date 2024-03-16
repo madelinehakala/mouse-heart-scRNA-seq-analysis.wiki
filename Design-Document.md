@@ -17,6 +17,8 @@ Physicians have long understood that proper muscle contraction is critical to th
 
 Working with scRNA-Seq data is typically more complicated than working with bulk RNA-Seq data. An initial challenge we will have for this project is specifically selecting for our cells of interest: muscle contraction cells within Zones II and III of the heart. Doing so will require clustering and filtering of data by utilizing the expression levels of known marker genes. Once this has been performed, the remaining computational tasks will be relatively straightforward.
 
+<img width="766" alt="Screen Shot 2024-03-15 at 7 10 02 PM" src="https://github.com/madelinehakala/mouse-heart-scRNA-seq-analysis/assets/117949834/ffd0178a-6e30-4b97-a0e9-445dabcc00f2">
+
 
 ## Goals & Non-Goals
 At its core, this is a very data-driven project. Therefore, our final pipeline will be built specifically for the scRNA-Seq mouse heart dataset that we are using. While, time-permitting, we may update the pipeline to be more readily generalizable for other projects, our main goal is data analysis, not package-building. Specific goals and non-goals are listed below.
@@ -35,7 +37,7 @@ At its core, this is a very data-driven project. Therefore, our final pipeline w
 
 
 
-<img width="766" alt="Screen Shot 2024-03-15 at 7 10 02 PM" src="https://github.com/madelinehakala/mouse-heart-scRNA-seq-analysis/assets/117949834/ffd0178a-6e30-4b97-a0e9-445dabcc00f2">
+
 
 ## Milestones
 A tentative timeline for the completion of this project is below. Our current plan is to work primarily as a group rather than dividing up the project responsibilities. More specific details will be added on individual responsibilities as they are determined. 
