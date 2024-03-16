@@ -39,7 +39,7 @@ At its core, this is a very data-driven project. Therefore, our final pipeline w
 <img width="766" alt="Screen Shot 2024-03-15 at 7 10 02 PM" src="https://github.com/madelinehakala/mouse-heart-scRNA-seq-analysis/assets/117949834/ffd0178a-6e30-4b97-a0e9-445dabcc00f2">
 
 ## Milestones
-A tentative timeline for the completion of this project is below. More specific details will be added on individual responsibilities as they are determined.
+A tentative timeline for the completion of this project is below. Our current plan is to work primarily as a group rather than dividing up the project responsibilities. More specific details will be added on individual responsibilities as they are determined. 
 
 <img width="823" alt="Screen Shot 2024-03-15 at 8 00 17 PM" src="https://github.com/madelinehakala/mouse-heart-scRNA-seq-analysis/assets/117949834/7bcdffee-73b6-4f42-8804-cf47623c8afd">
 
