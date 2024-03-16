@@ -41,6 +41,7 @@ A variety of packages and tools will be used to build this pipeline. An ongoing 
 * Gene Expression Omnibus (GEO): the database where our data is stored (https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE132658)
 * Cell Ranger: the analysis pipeline we will use to perform data preprocessing steps (https://www.10xgenomics.com/support/software/cell-ranger/latest)
 * Seurat: the package we will use to analyze/cluster our data once it has been preprocessed in Cell Ranger
+* Matplotlib/Seaborn: packages we will use for final visualization of our data
 
 
 ## Milestones
