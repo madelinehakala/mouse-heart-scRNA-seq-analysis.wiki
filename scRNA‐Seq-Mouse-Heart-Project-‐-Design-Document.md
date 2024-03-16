@@ -22,7 +22,17 @@ Physicians have long understood that proper muscle contraction is critical to th
 
 
 ## Goals & Non-Goals
-* INSERT HERE
+**Goals:**
+* Update the previously-created pipeline to select for cells from Zones II and III
+* Select for muscle cells within Zones II and III by utilizing muscle cell marker genes
+* Determine average expression levels of 20-30 muscle contraction genes
+* Calculate relative expression levels of 20-30 muscle contraction genes for each individual muscle cell
+* Time permitting, conduct additional analysis and data visualization using the calculated relative expression levels
+
+**Non-Goals**:
+* Creating a pipeline that is widely-applicable
+* Optimizing the pipeline's efficiency
+* Conducting significant analysis once the relative expression levels are determined
 
 ## Proposed Solutions
 * INSERT HERE
