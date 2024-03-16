@@ -1,22 +1,25 @@
 ## Overview
 This project is a collaboration between bioinformatics students in COMP 383/483 and the Barefield Lab of Loyola University Chicago's Health Sciences Campus (https://www.barefieldlab.org). The Barefield Lab, led by Dr. David Barefield, seeks to understand how genetic mutations give rise to serious heart health issues. Improper muscle contraction within the heart is one of the lab's current areas of interest.
 
-The overall goal of our project is to build a pipeline to analyze scRNA-Seq data from the mouse heart. We are aiming to quantify and compare the expression levels of genes that are known to be implicated in muscle contraction in **individual muscle cells** in the heart. Traditional RNA-Seq analysis approaches utilize average expression levels of genes, but this can lead to inappropriate assumptions that all cells within a cluster express genes in a homogeneous manner. By outputting the relative expression levels of muscle contraction genes in individual muscle cells, we can begin to understand the differences in gene expression levels between individual cells. Additionally, we can assess which genes tend to be expressed together--and which genes are rarely expressed together. This will provide valuable insight into the genes that must be expressed together in muscle cells to promote proper heart contraction.
+The overall goal of our project is to build a pipeline to analyze scRNA-Seq data from the mouse heart. We are aiming to quantify and compare the expression levels of genes that are known to be implicated in muscle contraction in individual muscle cells in the heart. Traditional RNA-Seq analysis approaches utilize average expression levels of genes, but this can lead to inappropriate assumptions that all cells within a cluster express genes in a homogeneous manner. By outputting the relative expression levels of muscle contraction genes in individual muscle cells, we can begin to understand the differences in gene expression levels between individual cells. Additionally, we can assess which genes tend to be expressed together--and which genes are rarely expressed together. This will provide valuable insight into the genes that must be expressed together in muscle cells to promote proper heart contraction.
 
-The general workflow is as follows:
+**The general workflow is as follows:**
 1. Retrieve data from GEO.
 2. Select cells from Zones II and III.
-2. Quantify gene expression levels.
-3. Select for muscle cells, filtering out other cell types, by utilizing the expression levels of muscle marker genes (Myh6 and Actc1).
-4. Calculation the average expression levels of 20-30 muscle contraction genes (specifically in the muscle cells).
-5. Calculate the relative expression levels of the 20-30 muscle contraction genes in each muscle cell compared to the population average and output a table.
+3. Quantify gene expression levels.
+4. Select for muscle cells, filtering out other cell types, by utilizing the expression levels of muscle marker genes (Myh6 and Actc1).
+5. Calculation the average expression levels of 20-30 muscle contraction genes (specifically in the muscle cells).
+6. Calculate the relative expression levels of the 20-30 muscle contraction genes in individual cells compared to the population average.
+7. Output these findings to a well-organized table for additional analysis.
+
+![images](https://github.com/madelinehakala/mouse-heart-scRNA-seq-analysis/assets/117949834/2ae6cf97-4b35-4da0-ba93-aa76b2999e7d)
 
 ## Context
 Proper muscle contraction is critical to the 
 
 Historically, researchers have assumed that many tissues in the heart exhibit relative tissue and cell homogeneity. With the rise of scRNA-Seq technology, we are now able to compare the expression levels of genes in different cell types, which has begun to challenge this assumption of homogeneity. Through selecting for muscle cells in a scRNA-Seq dataset, we are able to assess the true level of homogeneity present in the muscle tissue of the mouse heart.
 
-![images](https://github.com/madelinehakala/mouse-heart-scRNA-seq-analysis/assets/117949834/2ae6cf97-4b35-4da0-ba93-aa76b2999e7d)
+
 
 ## Goals & Non-Goals
 * INSERT HERE
