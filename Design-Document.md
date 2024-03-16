@@ -34,8 +34,8 @@ At its core, this is a very data-driven project. Therefore, our final pipeline w
 * Adding significant functionality for the analysis of relative expression levels, once obtained
 
 ## Proposed Solutions
-
-
+**Pipeline:**
+<img width="969" alt="Screen Shot 2024-03-15 at 9 42 04 PM" src="https://github.com/madelinehakala/mouse-heart-scRNA-seq-analysis/assets/117949834/772b94e4-8d82-4919-beb4-6cb01e2b47a9">
 
 
 
