@@ -28,8 +28,11 @@ Physicians have long understood that proper muscle contraction is critical to th
 * INSERT HERE
 
 ## Milestones
-A tentative timeline for the completion of this project is below.
+A tentative timeline for the completion of this project is below. More specific details will be added on individual responsibilities as they are determined.
 
-<img width="812" alt="Screen Shot 2024-03-15 at 7 57 34 PM" src="https://github.com/madelinehakala/mouse-heart-scRNA-seq-analysis/assets/117949834/6cfc45b7-7117-4953-92c8-fba995efaccd">
+<img width="831" alt="Screen Shot 2024-03-15 at 7 59 10 PM" src="https://github.com/madelinehakala/mouse-heart-scRNA-seq-analysis/assets/117949834/5205f829-b5d8-4875-836b-adad6ae372e8">
+
+
+
 
 
