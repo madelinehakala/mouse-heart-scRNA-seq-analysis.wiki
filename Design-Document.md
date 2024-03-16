@@ -5,18 +5,17 @@ The overall goal of our project is to build a pipeline to analyze scRNA-Seq data
 
 **The general workflow is as follows:**
 1. Retrieve data from GEO.
-2. Select cells from Zones II and III.
-3. Quantify gene expression levels.
-4. Select for muscle cells, filtering out other cell types, by utilizing the expression levels of muscle marker genes (Myh6 and Actc1).
-5. Calculation the average expression levels of 20-30 muscle contraction genes (specifically in the muscle cells).
-6. Calculate the relative expression levels of the 20-30 muscle contraction genes in individual cells compared to the population average.
-7. Output these findings to a well-organized table for additional analysis.
+2. Quantify gene expression levels.
+3. Select for muscle cells, filtering out other cell types, by utilizing the expression levels of muscle marker genes (Myh6 and Actc1).
+4. Calculation the average expression levels of 20-30 muscle contraction genes (specifically in the muscle cells).
+5. Calculate the relative expression levels of the 20-30 muscle contraction genes in individual cells compared to the population average.
+6. Output these findings to a well-organized table for additional analysis.
 
 
 ## Context
 Physicians have long understood that proper muscle contraction is critical to the overall function of the heart. The genetic basic behind muscle contraction in the heart, however, is still an active area of research. Historically, researchers had assumed that the cells within a cluster, such as the muscle cells involved in heart contraction, were relatively homogenous in regard to gene expression. Health conditions, therefore, were assumed to be the result of genetic mutations or gene expression issues that were consistent across all of the cells in a cluster. With the rise of scRNA-Seq technology, we are now able to compare the expression levels of genes in individual cells, which has begun to challenge this assumption of homogeneity. Through selecting for muscle cells in a scRNA-Seq dataset, we will be able to assess the true level of homogeneity present in the muscle tissue of the mouse heart. In doing so, we can determine which (potentially different) combinations of genes must be expressed together to allow the heart to contract normally.
 
-Working with scRNA-Seq data is typically more complicated than working with bulk RNA-Seq data. An initial challenge we will have for this project is specifically selecting for our cells of interest: muscle contraction cells within Zones II and III of the heart. Doing so will require clustering and filtering of data by utilizing the expression levels of known marker genes. Once this has been performed, the remaining computation 
+Working with scRNA-Seq data is typically more complicated than working with bulk RNA-Seq data. An initial challenge we will have for this project is specifically selecting for our cells of interest: muscle contraction cells within Zones II and III of the heart. Doing so will require clustering and filtering of data by utilizing the expression levels of known marker genes. Once this has been performed, the remaining computational tasks will be relatively straightforward.
 
 
 ## Goals & Non-Goals
