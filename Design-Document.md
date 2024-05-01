@@ -26,10 +26,10 @@ At its core, this is a very data-driven project. Therefore, our final pipeline w
 **Goals:**
 * Filtering the data to include only muscle cells from Zones II and III
 * Determining both average and relative expression levels of 20-30 muscle contraction genes
-* Time permitting, conducting basic analysis and visualization using the relative expression levels of the muscle contraction genes
+* Conducting basic analysis and visualization using the relative expression levels of the muscle contraction genes
+* Updating code to be more readily generalizable for other tasks, once the above steps have been completed
 
 **Non-Goals**:
-* Building a pipeline that can be immediately utilized for other projects without changes to the code
 * Optimizing the pipeline's efficiency
 * Adding significant functionality for the analysis of relative expression levels, once obtained
 
@@ -44,7 +44,6 @@ Our proposed solution involves building a pipeline to quantify the expression le
 * Cell Ranger: the analysis pipeline we will use to perform data preprocessing steps (https://www.10xgenomics.com/support/software/cell-ranger/latest)
 * Seurat: the package we will use to analyze/cluster our data once it has been preprocessed in Cell Ranger
 * Matplotlib/Seaborn: packages we will use for final visualization of our data
-
 
 
 **Muscle Contraction Genes of Interest:**
